@@ -23,3 +23,6 @@ Definidas pelo dono do perfil em 20/12/2026. Valem para todo conteúdo criado e 
 ## Material
 - Fotos e vídeos ficam no Drive dayoffliving (pasta Atacama e as próximas).
 - Não usar imagens com rostos de desconhecidos em primeiro plano, documentos, QR codes ou dados pessoais.
+
+## Estilo
+- Formatos, ganchos, edição, música e escrita seguem o ESTILO.md (baseado nos 30 maiores criadores de viagem).
