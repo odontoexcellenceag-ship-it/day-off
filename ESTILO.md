@@ -86,6 +86,35 @@ Números de seguidores são aproximados e vêm das fontes no fim deste arquivo.
 - Uma pergunta para puxar comentário ("tu iria?").
 - De 3 a 5 hashtags específicas (#atacama #dicasdeviagem #mochilao #chile).
 
+## Diagnóstico do canal @DayOffBr (YouTube, 20/12/2026)
+
+"Day Off - Gabriel e Paula", 56 inscritos, 32 vídeos. Série Chile em episódios.
+
+| Vídeo longo | Duração | Views |
+|---|---|---|
+| COMO CHEGAR AO ATACAMA - Transfer, Preços e Dicas para Economizar! (Ep.04) | 18:29 | 861 |
+| ATACAMA GASTANDO POUCO! Garganta del Diablo, Laguna Cejar (Ep.05) | 25:30 | 709 |
+| Primeiro dia em Santiago - Vinícola Alyan (Ep.01) | 16:54 | 691 |
+| UM OÁSIS NO MEIO DO ATACAMA! Termas de Puritama (Ep.06) | 25:36 | 538 |
+| Passeios, compras e comidas em Santiago (Ep.03) | 24:32 | 493 |
+| Dia completo em Santiago - El Colorado (Ep.02) | 24:31 | 202 |
+| O INÍCIO DE TUDO | 3:49 | 95 |
+
+Shorts: os melhores tiveram 1,8 mil, 1,4 mil ("#feeling #mountains #neve"), 1,2 mil ("Temporada de neve estendida!", "Que sensação mágica!") e 1,1 mil. Os que têm só a data como título ficaram entre 111 e 922.
+
+O que os números dizem:
+1. **Título com utilidade ganha.** "Como chegar… preços e dicas" e "gastando pouco" são os mais vistos, como nos grandes criadores. Título de diário ("primeiro dia", "dia completo") rende menos.
+2. **Vídeos longos demais para o tamanho do canal.** De 24 a 26 min com poucos inscritos. Os grandes nesse estágio fazem de 10 a 15 min ou cortam em Shorts.
+3. **Shorts sem gancho.** Título com data ou só hashtags não diz por que assistir. Os melhores têm uma frase de emoção ou novidade.
+4. **Neve e montanha puxam views.** Paisagem impactante no primeiro segundo funciona.
+
+O que fazer daqui pra frente:
+- Título no formato promessa + lugar + dado: "ATACAMA COM R$ X: o que vale e o que é furada".
+- Cada vídeo longo vira de 3 a 5 Shorts/Reels, um com cada dica (o mesmo material serve para o Instagram).
+- Shorts sempre com frase-gancho no título e na tela, nunca só a data.
+- Vídeo longo entre 12 e 18 min, com capítulos e preço na tela.
+- Capa com rosto de vocês reagindo + paisagem + até 3 palavras.
+
 ## Fontes
 - vidiq.com (ranking YouTube travel), nexlev.io, orbitvibe.com, tryklint.ai, hypeauditor.com, stackinfluence.com, topyappers.com
 - aubrium.com, hooked.so, scrptly.io, reelkraftmedia.com (padrões de reels virais)
