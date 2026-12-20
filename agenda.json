@@ -24,6 +24,40 @@
    "status": "publicado",
    "publicado_em": "2026-12-20",
    "media_id": "18068823401526009"
+  },
+  {
+   "id": "reel-2026-12-21-garganta-del-diablo",
+   "data": "2026-12-21",
+   "hora": "12:00",
+   "tipo": "reel",
+   "video": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/reel-garganta-del-diablo.mp4",
+   "capa_ms": 1500,
+   "legenda": "Tour de bike no Atacama custa uns US$ 80. A gente foi por conta 🚲\n\n📍 Garganta del Diablo, Vale de Catarpe (San Pedro de Atacama)\n1. Aluga a bike direto em San Pedro, com capacete e mapa\n2. Entrada do Vale de Catarpe: uns 5.000 pesos chilenos\n3. Ida e volta dá uns 22 km. Sai cedo que à tarde o sol castiga\n4. Leva água, protetor e lanche\n\nEpisódio completo no YouTube: Day Off - Gabriel e Paula (@DayOffBr) 🎬\n\nTu iria de bike ou de tour?\nSalva pra tua viagem e manda pra quem vai contigo 📌\n\n#atacama #sanpedrodeatacama #dicasdeviagem #mochilao #chile",
+   "observacao": "Corte do Ep.05 (Atacama gastando pouco). Música original andina. Aguardando aprovação do dono.",
+   "status": "rascunho",
+   "publicado_em": null,
+   "media_id": null
+  },
+  {
+   "id": "carrossel-2026-12-21-atacama-6-coisas",
+   "data": "2026-12-21",
+   "hora": "19:00",
+   "tipo": "carrossel",
+   "imagens": [
+    "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/carrossel-atacama-1.jpg",
+    "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/carrossel-atacama-2.jpg",
+    "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/carrossel-atacama-3.jpg",
+    "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/carrossel-atacama-4.jpg",
+    "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/carrossel-atacama-5.jpg",
+    "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/carrossel-atacama-6.jpg",
+    "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/carrossel-atacama-7.jpg",
+    "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/carrossel-atacama-8.jpg"
+   ],
+   "legenda": "Atacama: 6 coisas que a gente aprendeu lá 🏜️ (arrasta pro lado)\n\nBase em San Pedro, 2.400 m de altitude, bike no lugar do tour, boiar na Laguna Cejar, céu de estrela absurdo e frio de noite. A série completa do Chile tá no YouTube: Day Off - Gabriel e Paula (@DayOffBr) 🎬\n\nQual dessas tu não sabia?\nSalva pra montar teu roteiro 📌\n\n#atacama #sanpedrodeatacama #dicasdeviagem #mochilao #chile",
+   "observacao": "Carrossel de 8 slides 4:5. Aguardando aprovação do dono.",
+   "status": "rascunho",
+   "publicado_em": null,
+   "media_id": null
   }
  ]
 }
