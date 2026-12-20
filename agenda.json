@@ -14,6 +14,16 @@
    "status": "publicado",
    "publicado_em": "2026-12-20T10:30-03:00",
    "media_id": "18124243033993307"
+  },
+  {
+   "id": "reel-2026-12-20-atacama-4-dicas",
+   "data": "2026-12-20",
+   "tipo": "reel",
+   "video": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/teste/reel-atacama-4-dicas.mp4",
+   "observacao": "Reel feito com HyperFrames, música folk original; aprovado pelo dono no chat",
+   "status": "publicado",
+   "publicado_em": "2026-12-20",
+   "media_id": "18068823401526009"
   }
  ]
 }
