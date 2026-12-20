@@ -2,5 +2,18 @@
  "perfil": "@dayoffbra",
  "fuso": "America/Sao_Paulo",
  "regras": "Publicar só itens com status aprovado e publicado_em vazio, na data de hoje (fuso America/Sao_Paulo). Nunca alterar legenda, imagem ou data. Se falhar, parar e avisar; não tentar de novo.",
- "itens": []
+ "itens": [
+  {
+   "id": "teste-story-2026-12-20",
+   "data": "2026-12-20",
+   "hora": "10:30",
+   "tipo": "story",
+   "imagem": null,
+   "video": "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/teste/dayoff-story-teste.mp4",
+   "observacao": "Teste manual: vídeo feito com HyperFrames a partir das fotos do Atacama",
+   "status": "publicado",
+   "publicado_em": "2026-12-20T10:30-03:00",
+   "media_id": "18124243033993307"
+  }
+ ]
 }
