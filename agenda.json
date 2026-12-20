@@ -1,0 +1,6 @@
+{
+ "perfil": "@dayoffbra",
+ "fuso": "America/Sao_Paulo",
+ "regras": "Publicar só itens com status aprovado e publicado_em vazio, na data de hoje (fuso America/Sao_Paulo). Nunca alterar legenda, imagem ou data. Se falhar, parar e avisar; não tentar de novo.",
+ "itens": []
+}
