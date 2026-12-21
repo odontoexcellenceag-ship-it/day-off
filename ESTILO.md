@@ -56,7 +56,7 @@ Números de seguidores são aproximados e vêm das fontes no fim deste arquivo.
 ## Como isso vira regra no Day off
 
 ### Reels (padrão)
-- 15 a 30 s, vertical 9:16.
+- Perto de 30 s (pedido do dono), vertical 9:16.
 - 0 a 2 s: o plano mais bonito ou estranho + o gancho escrito, com no máximo 7 palavras.
 - Miolo: de 3 a 4 dicas ou fatos, cada um com número em etiqueta (estilo fita, já em uso) e um dado concreto.
 - Perto do fim: virada em câmera lenta ou plano aberto de paisagem.
@@ -76,9 +76,12 @@ Números de seguidores são aproximados e vêm das fontes no fim deste arquivo.
 - Sequência de 3 a 5 stories que contam um momento. Sempre com música.
 
 ### Música
+- Deserto, praia e lugares quentes: reggae acústico (violão abafado no contratempo, baixo redondo, 70 a 80 bpm). Pedido do dono.
 - Do estilo do lugar (andina no Chile e na Bolívia, por exemplo) ou folk de violão animado (110 a 130 bpm) com corte na batida.
 - Calmo e dedilhado só para a virada ou para pôr do sol.
 - Só trilha original ou livre de direitos. As músicas virais do Instagram não podem ser colocadas pela API, só manualmente no app.
+
+- Preços: usar o que a gente pagou de verdade (perguntar ao dono antes) e comparar com o tour. Ex.: Garganta del Diablo, tour 40 mil pesos por pessoa x bike alugada 7 mil + taxa do parque.
 
 ### Escrita (legenda)
 - Primeira linha = o gancho de novo, com o nome do lugar.
