@@ -54,9 +54,9 @@
     "https://raw.githubusercontent.com/odontoexcellenceag-ship-it/day-off/main/midia/2026-12-21/carrossel-atacama-8.jpg"
    ],
    "legenda": "Atacama: 6 coisas que a gente aprendeu lá 🏜️ (arrasta pro lado)\n\nBase em San Pedro, 2.400 m de altitude, bike no lugar do tour, boiar na Laguna Cejar, céu de estrela absurdo e frio de noite. A série completa do Chile tá no YouTube: Day Off - Gabriel e Paula (@DayOffBr) 🎬\n\nQual dessas tu não sabia?\nSalva pra montar teu roteiro 📌\n\n#atacama #sanpedrodeatacama #dicasdeviagem #mochilao #chile",
-   "observacao": "Carrossel de 8 slides 4:5. Slide 4 com preços reais do dono. Aprovado pelo dono no chat em 21/12; publicar em 22/12.",
-   "status": "aprovado",
-   "publicado_em": null,
+   "observacao": "Carrossel de 8 slides 4:5. Slide 4 com preços reais do dono. Aprovado pelo dono no chat em 21/12; publicar em 22/12. Publicado manualmente por esta sessão pelo Windsor (a tarefa automática das 19h07 rodou sem o conector). media_id não retornado (timeout na resposta).",
+   "status": "publicado",
+   "publicado_em": "2026-12-22T19:31-03:00",
    "media_id": null
   }
  ]
