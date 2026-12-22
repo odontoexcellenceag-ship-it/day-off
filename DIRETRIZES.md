@@ -26,3 +26,10 @@ Definidas pelo dono do perfil em 20/12/2026. Valem para todo conteúdo criado e 
 
 ## Estilo
 - Formatos, ganchos, edição, música e escrita seguem o ESTILO.md (baseado nos 30 maiores criadores de viagem).
+
+## Publicação (a partir de 22/12/2026)
+- Ferramenta: Buffer (organização "My organization"). O dono escolheu o Buffer no lugar do Windsor.
+- Fluxo: Claude prepara → dono aprova no chat → Claude agenda o post direto no Buffer com data e hora → o Buffer publica sozinho.
+- Reels podem usar áudio do Instagram pelo Buffer (busca de áudio); se não houver, música original.
+- agenda.json continua sendo o registro: status "agendado" com o id do post no Buffer, e "publicado" depois.
+- Windsor fica só para ler métricas.
