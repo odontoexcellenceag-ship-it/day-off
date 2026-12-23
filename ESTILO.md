@@ -60,7 +60,7 @@ Números de seguidores são aproximados e vêm das fontes no fim deste arquivo.
 - 0 a 2 s: o plano mais bonito ou estranho + o gancho escrito, com no máximo 7 palavras.
 - Miolo: de 3 a 4 dicas ou fatos, cada um com número em etiqueta (estilo fita, já em uso) e um dado concreto.
 - Perto do fim: virada em câmera lenta ou plano aberto de paisagem.
-- Fim: "salva pra tua viagem" ou "manda pra quem vai contigo".
+- Fim: "salva pra sua viagem" ou "manda pra quem vai com você".
 - Cor quente e contraste suave, a mesma em todos. Fonte Montserrat pesada + etiqueta Permanent Marker.
 
 ### Formatos que vamos repetir (rodízio)
@@ -86,7 +86,7 @@ Números de seguidores são aproximados e vêm das fontes no fim deste arquivo.
 ### Escrita (legenda)
 - Primeira linha = o gancho de novo, com o nome do lugar.
 - Depois 3 a 5 linhas curtas com as dicas, em tom de mochileiro: "pega leve na altitude", "leva casaco que à noite gela".
-- Uma pergunta para puxar comentário ("tu iria?").
+- Uma pergunta para puxar comentário ("você iria?").
 - De 3 a 5 hashtags específicas (#atacama #dicasdeviagem #mochilao #chile).
 
 ## Diagnóstico do canal @DayOffBr (YouTube, 20/12/2026)
@@ -123,3 +123,5 @@ O que fazer daqui pra frente:
 - aubrium.com, hooked.so, scrptly.io, reelkraftmedia.com (padrões de reels virais)
 - estevampelomundo.com.br, eldogomes.com.br, influency.me (criadores brasileiros)
 - en.wikipedia.org/wiki/Nas_Daily, en.wikipedia.org/wiki/Drew_Binsky
+
+- Tratamento: sempre "você/sua", nunca "tu/tua" (pedido do dono).
